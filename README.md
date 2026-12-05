@@ -1,4 +1,17 @@
-# DUBLASKIZON V88.25
+# DUBLASKIZON
+
+## Versão mais recente — V88.98 para Windows
+
+- [Baixar DUBLASKIZON-V88.98.zip](https://github.com/bruunomg/DUBLASKIZON/releases/download/V88.98/DUBLASKIZON-V88.98.zip)
+- [Ver a release V88.98](https://github.com/bruunomg/DUBLASKIZON/releases/tag/V88.98)
+
+Extraia o ZIP e abra `Dublaskizon V88.98.exe` ou `Dublaskizon_Portatil V88.98.exe`. O ZIP também contém o código-fonte desta versão.
+
+- **Texto para Fala** permite desinstalar motores e pesos por componente, inclusive em pastas cadastradas em outros discos.
+- **Requisitos** permite escolher onde instalar ferramentas e guardar modelos. O download dos novos pesos pode retomar do trecho já salvo.
+- **Motores de voz** incluem VoxCPM2, Fish S2-Pro, F5-TTS PT-BR e IndexTTS 2. O IndexTTS 2 oficial sintetiza em inglês e chinês.
+
+## Manual e histórico da V88.25
 
 Atualização completa para Windows, com código-fonte e dois executáveis prontos.
 
